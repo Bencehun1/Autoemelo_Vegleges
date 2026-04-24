@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Con_Emelo/1.0.0": {
+        "runtime": {
+          "Con_Emelo.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Con_Emelo/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

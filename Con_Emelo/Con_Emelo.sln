@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36401.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Con_Emelo", "Con_Emelo\Con_Emelo.csproj", "{89D80B88-CD00-485E-8867-4165EDD08674}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{89D80B88-CD00-485E-8867-4165EDD08674}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{89D80B88-CD00-485E-8867-4165EDD08674}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{89D80B88-CD00-485E-8867-4165EDD08674}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{89D80B88-CD00-485E-8867-4165EDD08674}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D278D29B-DDE1-405D-BD2D-C0158C6F67F4}
+	EndGlobalSection
+EndGlobal

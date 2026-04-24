@@ -1,0 +1,14 @@
+C:\Users\penzes.bence.nandor\source\repos\Con_Emelo\Con_Emelo\bin\Debug\net8.0\Con_Emelo.exe
+C:\Users\penzes.bence.nandor\source\repos\Con_Emelo\Con_Emelo\bin\Debug\net8.0\Con_Emelo.deps.json
+C:\Users\penzes.bence.nandor\source\repos\Con_Emelo\Con_Emelo\bin\Debug\net8.0\Con_Emelo.runtimeconfig.json
+C:\Users\penzes.bence.nandor\source\repos\Con_Emelo\Con_Emelo\bin\Debug\net8.0\Con_Emelo.dll
+C:\Users\penzes.bence.nandor\source\repos\Con_Emelo\Con_Emelo\bin\Debug\net8.0\Con_Emelo.pdb
+C:\Users\penzes.bence.nandor\source\repos\Con_Emelo\Con_Emelo\obj\Debug\net8.0\Con_Emelo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\penzes.bence.nandor\source\repos\Con_Emelo\Con_Emelo\obj\Debug\net8.0\Con_Emelo.AssemblyInfoInputs.cache
+C:\Users\penzes.bence.nandor\source\repos\Con_Emelo\Con_Emelo\obj\Debug\net8.0\Con_Emelo.AssemblyInfo.cs
+C:\Users\penzes.bence.nandor\source\repos\Con_Emelo\Con_Emelo\obj\Debug\net8.0\Con_Emelo.csproj.CoreCompileInputs.cache
+C:\Users\penzes.bence.nandor\source\repos\Con_Emelo\Con_Emelo\obj\Debug\net8.0\Con_Emelo.dll
+C:\Users\penzes.bence.nandor\source\repos\Con_Emelo\Con_Emelo\obj\Debug\net8.0\refint\Con_Emelo.dll
+C:\Users\penzes.bence.nandor\source\repos\Con_Emelo\Con_Emelo\obj\Debug\net8.0\Con_Emelo.pdb
+C:\Users\penzes.bence.nandor\source\repos\Con_Emelo\Con_Emelo\obj\Debug\net8.0\Con_Emelo.genruntimeconfig.cache
+C:\Users\penzes.bence.nandor\source\repos\Con_Emelo\Con_Emelo\obj\Debug\net8.0\ref\Con_Emelo.dll
